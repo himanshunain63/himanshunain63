@@ -19,4 +19,4 @@ Grinding competitive programming one problem at a time.
 - Email: himanshunain163@gmail.com
 
 ---
-"The expert in anything was once a beginner."
+"The expert in anything was once a beginner..."
