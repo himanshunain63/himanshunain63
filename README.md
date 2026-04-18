@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Himanshu Nain 👋
 
-<!--
-**himanshunain63/himanshunain63** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student @ GJUST Hisar (2025–2029)
 
-Here are some ideas to get you started:
+Currently focused on learning C++ and Data Structures & Algorithms.
+Grinding competitive programming one problem at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm doing
+- Learning C++ fundamentals
+- Studying DSA (Arrays, Linked Lists, Stacks, Queues...)
+- Starting out on Codeforces & LeetCode
+
+## 🛠️ Skills
+- C++ (learning)
+- Problem Solving
+
+## 📫 Connect with me
+- LinkedIn: linkedin.com/in/himanshu-gjust
+- Email: himanshunain163@gmail.com
+
+---
+"The expert in anything was once a beginner."
